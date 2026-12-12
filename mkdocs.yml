@@ -1,97 +1,64 @@
 site_name: Hector Steenbergen-Cockerton
-site_description: Urban Sociology & Energy Transition Researcher
+site_description: Policy researcher and analyst working on the energy transition, housing and urban inequality. Research, evaluation and facilitation for public and non-profit organisations.
 site_author: Hector Steenbergen-Cockerton
 site_url: https://hec-steen.github.io
+copyright: © 2026 Hector Steenbergen-Cockerton
 
 nav:
   - Home: index.md
-  - About: about.md
-  - Blog: blog/index.md
-  - Art: drawings.md
   - Publications: publications.md
 
 theme:
   name: material
   language: en
+  favicon: assets/images/favicon.png
   palette:
-
-    # Palette toggle for light mode
-    - scheme: default
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
       primary: custom
       accent: custom
       toggle:
-        icon: material/brightness-7
+        icon: material/weather-night
         name: Switch to dark mode
-
-    # Palette toggle for dark mode
-    - scheme: slate
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
       primary: custom
       accent: custom
       toggle:
-        icon: material/brightness-4
+        icon: material/weather-sunny
         name: Switch to light mode
-
   font:
-    text: Inconsolata
-    code: Inconsolata
-
-  icon:
-    logo: material/map
-  favicon: favicon.png
+    text: Inter
+    code: JetBrains Mono
   features:
+    - navigation.tabs
     - navigation.top
-    - navigation.sections
-    - navigation.path
-    - search.suggest
-    - search.highlight
-    - content.code.copy
-    - header.autohide
-    - content.tooltips
 
-plugins:
-  - search
-  - blog:
-      blog_dir: blog
-      archive: false
-      categories: true
-      post_url_format: "{slug}"
-  - rss:
-      match_path: "blog/posts/.*"
-      date_from_meta:
-        as_creation: date.created
-        as_update: date.updated
-  - glightbox
+plugins: []
 
 extra:
+  generator: false
   social:
     - icon: fontawesome/brands/linkedin
-      name: Connect on LinkedIn
-      link: https://www.linkedin.com/in/your-linkedin/
+      name: LinkedIn
+      link: https://www.linkedin.com/in/hector-steenbergen-cockerton-3475b5166/
     - icon: fontawesome/regular/envelope
-      name: Send me an email
-      link: mailto:your@email.com
-
-hooks:
-  - hooks/socialmedia.py
+      name: Email
+      link: mailto:hectorsteenbergen@proton.me
+    - icon: fontawesome/brands/orcid
+      name: ORCID
+      link: https://orcid.org/0009-0007-3139-5438
 
 extra_css:
   - stylesheets/extra.css
-extra_javascript:
-  - assets/scripts/fade-in.js
 
 markdown_extensions:
-  - admonition
-  - pymdownx.superfences
-  - pymdownx.snippets
-  - abbr
   - attr_list
   - md_in_html
-  - pymdownx.tabbed:
-      alternate_style: true
-  - toc:
-      permalink: true
+  - admonition
   - footnotes
+  - toc:
+      permalink: false
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - pymdownx.blocks.caption

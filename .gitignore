@@ -16,5 +16,3 @@ site/
 # Claude Code local settings
 .claude/
 
-# Draft blog posts
-docs/blog/posts/the-lives-we-could-save.md
