@@ -1,6 +1,6 @@
 # hec-steen.github.io
 
-Source for https://hec-steen.github.io, built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
+Source for https://hectorsteenbergen.com, built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 Every push to `master` rebuilds and publishes the site through GitHub Actions.
 
 ## Editing
