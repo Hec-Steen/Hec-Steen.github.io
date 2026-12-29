@@ -91,37 +91,37 @@ My multidisciplinary, mixed-methods and system thinking approach is what I use t
 
 <div class="grid cards work" markdown>
 
--   <span class="meta">One Planet Port · Ongoing</span>
+-   <span class="meta">One Planet Port - Ongoing</span>
 
     __Right to Breathe__
 
     Working with [One Planet Port](https://oneplanetport.org/en/about/) on their [Right to Breathe](https://www.righttobreathe.eu) project, a citizen-science project where I develop surveys, engage with community groups, do stakeholder mapping and policy analysis to guide the project towards making an impact for Rotterdammers.
 
--   <span class="meta">Province of Zuid-Holland · Completed</span>
+-   <span class="meta">Provincie Zuid-Holland - IHS - Completed · 2026</span>
 
     __Kennis Zuid-Holland evaluation__
 
     While working at [IHS](https://www.ihs.nl/en), carried out an evaluation of the programme [Kennis Zuid-Holland](https://www.zuid-holland.nl/actueel/kennis-zuid-holland/), as part of a statutory, five-yearly external examination. This involved an intensive analysis across 23 prior projects, 163 documents and 16 expert interviews to evaluate the effectiveness and efficiency of the programme.
 
--   <span class="meta">Erasmus · IHS · TU Delft</span>
+-   <span class="meta">DE-CIST - IHS - Completed · 2025-2026</span>
 
     __De-Cist__
 
     A project between [Erasmus, IHS and TU Delft](https://de-cist.com), where I worked on social and spatial modelling of household energy use across Rotterdam, adding a social-equity layer to a retrofit-planning tool developed by TU Delft. My work is written up in a [paper](publications.md) and was delivered as part of a [workshop for practitioners and local officials](https://www.aanmelder.nl/decistworkshop/home).
 
--   <span class="meta">Horizon Europe · New European Bauhaus · Ongoing</span>
+-   <span class="meta">NEB Bottom-Up - IHS - Ongoing</span>
 
     __NEB Bottom-Up__
 
     Part of a team developing a co-creation and implementation framework for four community pilot projects in the Netherlands, Italy, Slovakia and Finland, as part of an [international consortium](https://cordis.europa.eu/project/id/101309397).
 
--   <span class="meta">Municipality of Rotterdam</span>
+-   <span class="meta">Citiverse - IHS - Ongoing</span>
 
     __Citiverse__
 
     Developing a learning-and-embedding method and approach for the Municipality of Rotterdam's Citiverse project, to make sure that knowledge moves between departments and stays in use after the project's end.
 
--   <span class="meta">RET · TU Delft · AMS Institute · MIT Senseable City Lab</span>
+-   <span class="meta">In-Transit - IHS - Completed · 2026</span>
 
     __In-Transit__
 
@@ -129,7 +129,7 @@ My multidisciplinary, mixed-methods and system thinking approach is what I use t
 
     [Press release →](https://convergence.nl/rotterdam-buses-measure-air-quality-and-heat-on-their-daily-routes/)
 
--   <span class="meta">ACORN the union · 2025</span>
+-   <span class="meta">ACORN the Union - Completed · 2025</span>
 
     __Hard Choices or No Choices__
 
