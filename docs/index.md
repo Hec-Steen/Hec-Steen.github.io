@@ -12,21 +12,21 @@ hide:
   - Each project is one list item inside the "grid cards" block below.
     Copy an existing item to add a new one.
   - Lines inside <!- - ... - -> comments are hidden on the live site.
-    Placeholder links are kept in comments: fill in the URL and remove
-    the comment markers to make a link appear.
 -->
 
 <section class="hero" markdown>
 
 <div class="hero__text" markdown>
 
-<p class="eyebrow">Policy researcher &amp; analyst</p>
+<p class="eyebrow">Research and analysis</p>
 
 # Hector Steenbergen-Cockerton { .hero__name }
 
-<p class="hero__lede">I help public and non-profit organisations understand complex problems well enough to act on them, in the energy transition, housing and urban inequality.</p>
+<p class="hero__lede">I help public and non-profit organisations understand complex problems, so they can act on them. <a href="#work">See some examples of my work below.</a></p>
 
-<p class="hero__sub">Research, evaluation and facilitation, from city-wide data to how people experience their situation. Based in Amsterdam, working across the Netherlands and Europe.</p>
+<p class="hero__sub">I work on the energy transition in our ports and cities, housing and urban inequality.</p>
+
+<p class="hero__sub">Research, evaluation and facilitation, from data-driven approaches to a people-focussed understanding. Based in Amsterdam, working across the Netherlands and Europe.</p>
 
 <div class="hero__actions" markdown>
 [Get in touch](#contact){ .md-button .md-button--primary }
@@ -48,13 +48,11 @@ hide:
 
 <div class="about__text" markdown>
 
-My work sits where housing, energy and climate adaptation meet questions of who gains and who loses. I move between scales: spatial and statistical modelling of whole cities, analysis of policies and programmes, and interviews and fieldwork with residents, officials and organisations.
+My research sits where systems of housing, energy and climate adaptation meet the question of who wins and who loses, and what this means for our cities and societies.
 
-Since 2025 I have carried out commissioned research and evaluation for the Province of Zuid-Holland, the Municipality of Rotterdam and EU-funded programmes at the Institute for Housing and Urban Development Studies, Erasmus University Rotterdam. I also work with One Planet Port on Right to Breathe, a citizen-science project on air pollution in Rotterdam's harbour neighbourhoods.
+I specialise in system-wide analysis, taking in different scales, from the neighbourhood to the international, and different focuses, linking organisational networks to policy processes and system dynamics.
 
-Before research, I worked in communications and organising: at the Bristol Pound, with ACORN the tenants' union, and in campaign management. That background shapes how I present findings and build agreement on next steps.
-
-I am increasingly interested in the political economy of transitions: material flows, economic interests, and how the costs and benefits of change are distributed.
+My multidisciplinary, mixed-methods and system thinking approach is what I use to identify complex problems and link them to solutions.
 
 </div>
 
@@ -73,19 +71,19 @@ I am increasingly interested in the political economy of transitions: material f
 
     ---
 
-    Spatial and statistical modelling (R, Python, GIS), network analysis, interviews and document analysis, used to find the underlying problem and the patterns around it.
+    GIS and spatial analysis, spatial and statistical modelling (R, Python), network analysis, interviews and document analysis, used to find the underlying problem and the patterns around it.
 
 -   __Evaluation and advice__
 
     ---
 
-    Programme and policy evaluation, impact assessment, and learning frameworks that keep knowledge in use after a project ends.
+    Programme and policy evaluation, impact assessment, and learning frameworks that allow organisations to keep lessons learned long after projects end.
 
 -   __Facilitation and engagement__
 
     ---
 
-    Workshops, co-creation design and engagement with residents, officials and partners. Training in GIS and spatial analysis.
+    Workshops, co-creation design and engagement with residents, officials and partners.
 
 </div>
 
@@ -97,48 +95,37 @@ I am increasingly interested in the political economy of transitions: material f
 
     __Right to Breathe__
 
-    Citizen-science air-quality monitoring with 25 residents in four Rotterdam harbour neighbourhoods. I map the stakeholders and networks involved, evaluate policy, and examine the material flows and economic interests behind port emissions.
-
-    <!-- [Project page →](URL) -->
-    <!-- [Press release →](URL) -->
+    Working with [One Planet Port](https://oneplanetport.org/en/about/) on their [Right to Breathe](https://www.righttobreathe.eu) project, a citizen-science project where I develop surveys, engage with community groups, do stakeholder mapping and policy analysis to guide the project towards making an impact for Rotterdammers.
 
 -   <span class="meta">Province of Zuid-Holland · Completed</span>
 
     __Kennis Zuid-Holland evaluation__
 
-    Statutory five-yearly external evaluation of a provincial knowledge programme: 23 projects, 163 documents, 16 interviews and two case studies. The report passed independent expert review and was submitted to the Provinciale Staten.
+    While working at [IHS](https://www.ihs.nl/en), carried out an evaluation of the programme [Kennis Zuid-Holland](https://www.zuid-holland.nl/actueel/kennis-zuid-holland/), as part of a statutory, five-yearly external examination. This involved an intensive analysis across 23 prior projects, 163 documents and 16 expert interviews to evaluate the effectiveness and efficiency of the programme.
 
-    <!-- [Report →](URL) -->
-
--   <span class="meta">Municipality of Rotterdam · TU Delft</span>
+-   <span class="meta">Erasmus · IHS · TU Delft</span>
 
     __De-Cist__
 
-    Social and spatial modelling of household energy use across Rotterdam, adding a social-equity layer to a retrofit-planning tool developed with TU Delft for the municipality.
-
-    <!-- [Project page →](URL) -->
+    A project between [Erasmus, IHS and TU Delft](https://de-cist.com), where I worked on social and spatial modelling of household energy use across Rotterdam, adding a social-equity layer to a retrofit-planning tool developed by TU Delft. My work is written up in a [paper](publications.md) and was delivered as part of a [workshop for practitioners and local officials](https://www.aanmelder.nl/decistworkshop/home).
 
 -   <span class="meta">Horizon Europe · New European Bauhaus · Ongoing</span>
 
     __NEB Bottom-Up__
 
-    A co-creation and implementation framework for four community pilots in the Netherlands, Italy, Slovakia and Finland.
-
-    <!-- [Project page →](URL) -->
+    Part of a team developing a co-creation and implementation framework for four community pilot projects in the Netherlands, Italy, Slovakia and Finland, as part of an [international consortium](https://cordis.europa.eu/project/id/101309397).
 
 -   <span class="meta">Municipality of Rotterdam</span>
 
     __Citiverse__
 
-    A learning framework for the city's two-year digital twin programme, so that knowledge moves between departments and stays in use after the programme ends.
-
-    <!-- [Project page →](URL) -->
+    Developing a learning-and-embedding method and approach for the Municipality of Rotterdam's Citiverse project, to make sure that knowledge moves between departments and stays in use after the project's end.
 
 -   <span class="meta">RET · TU Delft · AMS Institute · MIT Senseable City Lab</span>
 
     __In-Transit__
 
-    Measuring air quality and heat on Rotterdam's electric buses during their daily routes. I ran field operations and data management.
+    Measuring air quality in Rotterdam using its electric buses as mobile sensors. Here I ran field operations and data management for the project.
 
     [Press release →](https://convergence.nl/rotterdam-buses-measure-air-quality-and-heat-on-their-daily-routes/)
 
@@ -146,17 +133,7 @@ I am increasingly interested in the political economy of transitions: material f
 
     __Hard Choices or No Choices__
 
-    Co-authored report on a survey of 252 private renters in England and Wales about energy costs, housing conditions and retrofit-related eviction risk.
-
-    [Read the report →](https://acorntheunion.org.uk/wp-content/uploads/2025/12/ACORN-Warmer-Homes.pdf)
-
--   <span class="meta">University of Amsterdam · Amsterdam Zuidoost</span>
-
-    __Welzijn Dashboard__
-
-    Mapped more than 60 community organisations in Venserpolder into a network map used by local officials and residents.
-
-    [Project site →](https://www.welzijnsdashboard.nl/)
+    Co-authored a [report](https://acorntheunion.org.uk/wp-content/uploads/2025/12/ACORN-Warmer-Homes.pdf) on the conditions of private renters in England and Wales, ahead of recent government reforms, focussing on the problem of 'rennoviction'.
 
 </div>
 
@@ -166,7 +143,6 @@ I am increasingly interested in the political economy of transitions: material f
 
 - **Spatial variation in predictor profiles of household energy use in Rotterdam: an area-based geographically weighted random forest approach.** Steenbergen-Cockerton, H.R., Los, A. & Gianoli, A. *Energy Efficiency*, under review.
 - **Neutral spaces amid violence-induced segregation: social infrastructure and bridging social capital in a divided African city.** Madueke, K. & Steenbergen-Cockerton, H.R. *Urban Studies*, under review.
-- **Hard Choices or No Choices: consultation with renters on government proposals to improve the energy efficiency of private rental accommodation in England and Wales.** Patterson, D. & Steenbergen-Cockerton, H.R. ACORN, 2025. [Report](https://acorntheunion.org.uk/wp-content/uploads/2025/12/ACORN-Warmer-Homes.pdf)
 
 </div>
 
