@@ -30,13 +30,6 @@ hide:
 - **Neutral spaces amid violence-induced segregation: social infrastructure and bridging social capital in a divided African city.**
   Madueke, K. & Steenbergen-Cockerton, H.R. *Urban Studies* (Sage), special issue on urban segregation and inequality.
 
-## Book chapters
-
-### Forthcoming
-
-- **A situated degrowth framework for urban densification in the Global South.**
-  Steenbergen-Cockerton, H.R., Al-Jebaie, M., Khan, M.N. & Nessim Snaije, L. In *Degrowth and the Politics of Space: Tools for Thought and Action*. Amsterdam University Press.
-
 ## Reports
 
 - **Hard Choices or No Choices: consultation with renters regarding government proposals to improve the energy efficiency of private rental accommodation in England and Wales.**
@@ -53,9 +46,9 @@ hide:
   [doi:10.5194/icuc12-714](https://doi.org/10.5194/icuc12-714)
 
 - **Social determinants and spatial clustering of urban household energy use.**
-  Presentation at EAAMO 2025, ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization (Oxford local event).
+  Steenbergen-Cockerton, H.R. (2025). Presentation at EAAMO 2025, ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization (Oxford local event).
 
-- **The De-Cist project.**
-  Presentation at the European Urban Resilience Forum (EURESFO) 2025, Rotterdam.
+- **The De-Cist project: integrating a social-equity layer into data-driven retrofit planning for Rotterdam.**
+  Steenbergen-Cockerton, H.R. (2025). Presentation at the European Urban Resilience Forum (EURESFO) 2025, Rotterdam.
 
 </div>
