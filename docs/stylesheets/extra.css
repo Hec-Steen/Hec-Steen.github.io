@@ -176,7 +176,9 @@
   box-shadow: none;
   transition: border-color .15s;
 }
-.md-typeset .grid.cards > ul > li:hover { border-color: var(--gold); box-shadow: none; }
+.md-typeset .grid.cards > ul > li { transition: border-color .15s, background .15s; }
+.md-typeset .grid.cards > ul > li:hover { border-color: var(--gold); box-shadow: none; background: #f3f6f9; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover { background: #222b35; }
 .md-typeset .grid.cards > ul > li > hr { margin: 0.5rem 0; border-color: var(--rule); }
 .md-typeset .grid.cards strong { font-family: var(--sans); font-size: 1rem; font-weight: 600; }
 .md-typeset .grid.services { grid-template-columns: repeat(3, 1fr); }
