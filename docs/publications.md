@@ -48,7 +48,4 @@ hide:
 - **Social determinants and spatial clustering of urban household energy use.**
   Steenbergen-Cockerton, H.R. (2025). Presentation at EAAMO 2025, ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization (Oxford local event).
 
-- **The De-Cist project: integrating a social-equity layer into data-driven retrofit planning for Rotterdam.**
-  Steenbergen-Cockerton, H.R. (2025). Presentation at the European Urban Resilience Forum (EURESFO) 2025, Rotterdam.
-
 </div>
