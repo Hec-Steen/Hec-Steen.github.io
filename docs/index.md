@@ -58,7 +58,7 @@ My multidisciplinary, mixed-methods and system thinking approach is what I use t
 
 <figure class="about__figure">
   <img src="assets/images/presenting.jpg" alt="Hector presenting a retrofit-scenario tool to workshop participants" loading="lazy">
-  <figcaption>Presenting a retrofit-scenario tool at a stakeholder workshop in Rotterdam.</figcaption>
+  <figcaption>Presenting a retrofit-scenario tool at a meeting of experts and stakeholders in Delft</figcaption>
 </figure>
 
 </div>
@@ -71,7 +71,7 @@ My multidisciplinary, mixed-methods and system thinking approach is what I use t
 
     ---
 
-    GIS and spatial analysis, spatial and statistical modelling (R, Python), network analysis, interviews and document analysis, used to find the underlying problem and the patterns around it.
+    Spatial analysis, spatial and statistical modelling (R, Python, GIS), network analysis, interviews and document analysis, used to find the underlying problem and the patterns around it.
 
 -   __Evaluation and advice__
 
