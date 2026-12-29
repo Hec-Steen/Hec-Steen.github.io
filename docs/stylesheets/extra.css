@@ -193,6 +193,14 @@
 .md-typeset .grid.work p { margin: 0.4rem 0; }
 .md-typeset .grid.work a { font-size: 0.74rem; font-weight: 600; color: var(--accent); }
 
+.md-typeset .grid.work > ul > li {
+  border: 2px solid #b7c2cd;
+  transition: border-color .15s, background .15s;
+}
+.md-typeset .grid.work > ul > li:hover { background: #f3f6f9; }
+[data-md-color-scheme="slate"] .md-typeset .grid.work > ul > li { border-color: #3b4754; }
+[data-md-color-scheme="slate"] .md-typeset .grid.work > ul > li:hover { background: #222b35; }
+
 /* ---------- Publications ---------- */
 .md-typeset .pubs ul { list-style: none; padding: 0; margin-left: 0; }
 .md-typeset .pubs li { margin: 0 0 1.1rem; padding-left: 0.9rem; border-left: 2px solid var(--rule); }
